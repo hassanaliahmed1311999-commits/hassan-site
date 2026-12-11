@@ -263,3 +263,5 @@ body.en .sec-head{text-align:left}
 body.en .field-card h3,body.en .work-body h3,body.en .field-card p,body.en .work-body p{text-align:left}
 body.en .chip,body.en .m-cat{text-align:left}
 body.en .tl-item{border-left:2px solid rgba(211,171,95,.35);border-right:0;padding-left:14px;padding-right:0}
+
+@media(max-width:520px){.brand-name{font-size:12px;line-height:1.15}.brand-role{font-size:10px}}
