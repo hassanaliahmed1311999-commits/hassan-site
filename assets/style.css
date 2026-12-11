@@ -174,7 +174,7 @@ section{padding:52px 0 8px}
 .c-link .ico{width:34px;height:34px;border-radius:10px;background:rgba(211,171,95,.12);display:grid;place-items:center;flex:0 0 auto;color:var(--gold-bright)}
 .c-link .ico svg{width:17px;height:17px}
 .c-link small{display:block;font-size:11.5px;color:var(--muted);line-height:1.4}
-.c-link b{font-weight:600;font-size:14px;direction:ltr;display:block;text-align:start;word-break:break-all;color:#f6f2e9}
+.c-link b{font-weight:600;font-size:12.5px;direction:ltr;display:block;text-align:start;word-break:normal;overflow-wrap:break-word;color:#f6f2e9}
 
 /* footer */
 footer{margin-top:46px;padding:26px 0 40px;border-top:1px solid var(--line-soft)}
@@ -182,7 +182,10 @@ footer{margin-top:46px;padding:26px 0 40px;border-top:1px solid var(--line-soft)
 .foot-brand{display:flex;align-items:center;gap:10px}
 .foot-brand img{width:34px;height:34px;border-radius:9px;border:1px solid var(--line)}
 .foot-brand b{font-family:var(--font-display);color:var(--ink);font-weight:600;font-size:13.5px}
-.foot a{color:var(--ink-soft)}
+.foot a{color:var(--ink-soft);text-decoration:none;font-weight:600}
+.foot-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.foot-links a{color:var(--gold);border-bottom:1px solid rgba(211,171,95,.35);padding-bottom:1px}
+.foot-links a:hover{border-bottom-color:var(--gold)}
 
 /* page head for inner pages */
 .page-head{padding:36px 0 6px}
